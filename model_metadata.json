@@ -1,0 +1,93 @@
+{
+  "feature_cols": [
+    "Usia",
+    "Jenis_Kelamin",
+    "BMI",
+    "HR",
+    "SBP",
+    "SpO2",
+    "RR",
+    "Suhu",
+    "PaCO2",
+    "Albumin",
+    "Klorin",
+    "PaO2_FiO2",
+    "Trombosit",
+    "BUN",
+    "Kreatinin"
+  ],
+  "feature_labels": {
+    "Usia": "Usia (tahun)",
+    "Jenis_Kelamin": "Jenis Kelamin (L=1, P=0)",
+    "BMI": "BMI (kg/m²)",
+    "HR": "HR/Nadi (x/menit)",
+    "SBP": "SBP (mmHg)",
+    "SpO2": "SpO2 (%)",
+    "RR": "RR/Nafas (x/menit)",
+    "Suhu": "Suhu (°C)",
+    "PaCO2": "PaCO2 (mmHg)",
+    "Albumin": "Albumin (g/dL)",
+    "Klorin": "Klorin (mmol/L)",
+    "PaO2_FiO2": "PaO2/FiO2 (mmHg)",
+    "Trombosit": "Trombosit (10³/µL)",
+    "BUN": "BUN (mg/dL)",
+    "Kreatinin": "Kreatinin (mg/dL)"
+  },
+  "best_scenario": "Median + Class Weight Balanced",
+  "best_cv_auc": 0.9397,
+  "best_params": {
+    "rf__n_estimators": 300,
+    "rf__min_samples_split": 15,
+    "rf__min_samples_leaf": 2,
+    "rf__max_features": "log2",
+    "rf__max_depth": 4,
+    "rf__class_weight": "balanced_subsample"
+  },
+  "test_metrics_thr_050": {
+    "Accuracy": 0.8930232558139535,
+    "AUC_ROC": 0.9496774193548387,
+    "Sensitivity_Recall": 0.8166666666666667,
+    "Specificity": 0.9225806451612903,
+    "Precision": 0.8032786885245902,
+    "F1_Score": 0.8099173553719008,
+    "TN": 143,
+    "FP": 12,
+    "FN": 11,
+    "TP": 49
+  },
+  "optimal_youden_threshold": 0.4794,
+  "test_metrics_thr_opt": {
+    "Accuracy": 0.8837209302325582,
+    "AUC_ROC": 0.9496774193548387,
+    "Sensitivity_Recall": 0.8333333333333334,
+    "Specificity": 0.9032258064516129,
+    "Precision": 0.7692307692307693,
+    "F1_Score": 0.8,
+    "TN": 140,
+    "FP": 15,
+    "FN": 10,
+    "TP": 50
+  },
+  "iso_31000_thresholds": {
+    "rendah_hijau": "< 0.30",
+    "sedang_kuning": "0.30 - 0.60",
+    "tinggi_merah": ">= 0.60"
+  },
+  "feature_medians_train": {
+    "Usia": 56.0,
+    "Jenis_Kelamin": 1.0,
+    "BMI": 24.555,
+    "HR": 99.0,
+    "SBP": 124.0,
+    "SpO2": 95.0,
+    "RR": 23.0,
+    "Suhu": 36.5,
+    "PaCO2": 33.7,
+    "Albumin": 2.6,
+    "Klorin": 103.0,
+    "PaO2_FiO2": 362.9,
+    "Trombosit": 186.0,
+    "BUN": 38.41,
+    "Kreatinin": 2.0
+  }
+}
